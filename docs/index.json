@@ -1,0 +1,5 @@
+[
+  { "id": "welcome", "title": "Welcome", "file": "welcome.md", "images": [] },
+  { "id": "defense", "title": "Defense Budget Research", "file": "defense-budget-corruption-research.md", "images": [{ "file": "defense-chart.png", "caption": "Budget allocation anomaly chart" }] },
+  { "id": "consciousness", "title": "Measuring Consciousness: Schrödinger, Hoffman & the Observerse", "file": "measuring-consciousness.md", "images": [] }
+]
